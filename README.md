@@ -86,8 +86,10 @@ state of all six tasks is **Not Started**.
 soc-yuva-internship/
 │
 ├── README.md                     Repository overview and task tracker
+├── SECURITY.md                   Lab safety and responsible disclosure
 ├── LICENSE
 ├── .gitignore
+├── .gitattributes
 │
 ├── 01-security-fundamentals/     Task 01 — theoretical assessment
 ├── 02-hands-on-lab/              Task 02 — controlled SOC laboratory
