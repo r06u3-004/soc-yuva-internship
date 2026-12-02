@@ -1,0 +1,42 @@
+# Operating system artefacts
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Microsoft Office temporary and lock files
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+*.tmp
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.*
+
+# Virtual machines, packet captures and large lab artefacts
+# (keep these outside the repository or attach them to a release)
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.pcapng
+
+# Python and Node tooling, if scripts are added later
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/

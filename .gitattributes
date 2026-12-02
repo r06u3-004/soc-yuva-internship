@@ -1,0 +1,19 @@
+# Normalise line endings in the repository
+* text=auto eol=lf
+
+# Documentation and configuration
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary artefacts
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.pcap binary
+*.pcapng binary
