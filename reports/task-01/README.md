@@ -1,6 +1,6 @@
 # Report — Task 01
 
-> **Document status:** Deliverable added — assessment PDF registered; not submitted to Yuva.
+> **Document status:** Submitted 07-Dec-2026 — evaluation pending.
 > **Owner:** r06u3-004
 > **Related task:** Task 01 — Security Fundamentals Assessment
 > **Last updated:** 2026-12-07
@@ -15,9 +15,9 @@
 | Format | Word document (30 pages) with PDF export |
 | Version | 1.0 |
 | Added to repository | 2026-12-07 |
-| Submitted to Yuva | No |
-| Submission reference | — |
+| Submitted on | 2026-12-07 |
 | Status | Pending |
+| Score | Evaluation in progress... |
 
 ## 2. Expected content
 
@@ -67,7 +67,6 @@ aligned with the task objectives, not a claim of the official format.
 
 ## 6. Current state
 
-The assessment version 1.0 is registered in
-[`../../01-security-fundamentals/deliverables/`](../../01-security-fundamentals/deliverables/README.md)
-as a Word document and a PDF export, with SHA-256 checksums. It has not been submitted to
-Yuva Internship and no grade or feedback is recorded.
+The assessment version 1.0 was submitted on 2026-12-07. The evaluation is in progress and
+no score or feedback is recorded yet. The submitted files are in
+[`../../01-security-fundamentals/deliverables/`](../../01-security-fundamentals/deliverables/README.md).

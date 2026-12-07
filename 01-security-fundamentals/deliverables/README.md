@@ -1,6 +1,7 @@
 # Task 01 — Deliverables
 
-| File | Status |
+| Field | Value |
 |---|---|
-| [`TASK-01-security-fundamentals-assessment.pdf`](TASK-01-security-fundamentals-assessment.pdf) | Pending |
-| [`TASK-01-security-fundamentals-assessment.docx`](TASK-01-security-fundamentals-assessment.docx) | Pending |
+| Submitted At | 07-Dec-2026 |
+| Status | Pending |
+| Score | Evaluation in progress... |

@@ -28,7 +28,7 @@ reports/
 
 | Task | Report | Word file | Status | Submitted on | Notes |
 |---|---|---|---|---|---|
-| 01 | Security Fundamentals Assessment | [`TASK-01-security-fundamentals-assessment.docx`](../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.docx) | Pending | — | — |
+| 01 | Security Fundamentals Assessment | [`TASK-01-security-fundamentals-assessment.docx`](../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.docx) | Pending | 2026-12-07 | — |
 | 02 | Hands-On Lab Implementation | — | Not submitted | — | — |
 | 03 | Real-World Case Study Analysis | — | Not submitted | — | — |
 | 04 | Security Tool Mastery Project | — | Not submitted | — | — |
