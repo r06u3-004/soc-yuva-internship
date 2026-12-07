@@ -17,7 +17,7 @@
 | Added to repository | 2026-12-07 |
 | Submitted to Yuva | No |
 | Submission reference | — |
-| Status | Deliverable added — submission pending |
+| Status | Pending |
 
 ## 2. Expected content
 

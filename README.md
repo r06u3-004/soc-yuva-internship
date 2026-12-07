@@ -208,7 +208,7 @@ the repository owner adds it.
 | Test scenarios | Prepared as procedures; execution status is tracked in the test register |
 | Evidence | Not supplied yet |
 | KPI measurements | No measurements recorded |
-| Task 01 deliverable | Assessment DOCX and PDF added 2026-12-07; not submitted to Yuva |
+| Task 01 deliverables | Pending |
 | Word reports | No reports submitted |
 | Task completion | Task 01: In Progress. Tasks 02–06: Not Started |
 
