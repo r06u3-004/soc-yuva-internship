@@ -32,7 +32,7 @@ and Task 04.
 | Incident response lifecycle | [`incident-response-lifecycle.md`](incident-response-lifecycle.md) | Draft reference prepared |
 | Challenges and best practices | [`soc-challenges.md`](soc-challenges.md), [`best-practices.md`](best-practices.md) | Draft reference prepared |
 | Source list | [`references.md`](references.md) | Prepared |
-| Assessment PDF, version 1.0 | [`deliverables/TASK-01-security-fundamentals-assessment.pdf`](deliverables/TASK-01-security-fundamentals-assessment.pdf) | Added 2026-12-07 |
+| Assessment deliverables, version 1.0 (PDF and DOCX) | [`deliverables/`](deliverables/README.md) | Added 2026-12-07 |
 | Deliverable register | [`deliverables/README.md`](deliverables/README.md) | Maintained |
 | Word assessment report | [`../reports/task-01/`](../reports/task-01/README.md) | Not submitted |
 | Evidence | [`../evidence/task-01/`](../evidence/task-01/README.md) | Not supplied |

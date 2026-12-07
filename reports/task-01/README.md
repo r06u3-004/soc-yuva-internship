@@ -10,8 +10,9 @@
 | Field | Value |
 |---|---|
 | Official task | Security Fundamentals Assessment |
-| Report file | [`TASK-01-security-fundamentals-assessment.pdf`](../../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.pdf) |
-| Format | PDF (Word export), 30 pages |
+| Report file | [`TASK-01-security-fundamentals-assessment.docx`](../../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.docx) |
+| PDF export | [`TASK-01-security-fundamentals-assessment.pdf`](../../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.pdf) |
+| Format | Word document (30 pages) with PDF export |
 | Version | 1.0 |
 | Added to repository | 2026-12-07 |
 | Submitted to Yuva | No |
@@ -66,8 +67,7 @@ aligned with the task objectives, not a claim of the official format.
 
 ## 6. Current state
 
-The assessment PDF version 1.0 is registered in
+The assessment version 1.0 is registered in
 [`../../01-security-fundamentals/deliverables/`](../../01-security-fundamentals/deliverables/README.md)
-with its SHA-256 checksum. It has not been submitted to Yuva Internship and no grade or
-feedback is recorded. If the official submission requires `.docx`, the Word source must
-be added here as a new version.
+as a Word document and a PDF export, with SHA-256 checksums. It has not been submitted to
+Yuva Internship and no grade or feedback is recorded.

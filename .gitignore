@@ -26,6 +26,9 @@ desktop.ini
 *.pem
 credentials.*
 
+# Archives and submission packages
+*.zip
+
 # Virtual machines, packet captures and large lab artefacts
 # (keep these outside the repository or attach them to a release)
 *.vdi
