@@ -1,6 +1,6 @@
 # Task 01 — Security Fundamentals Assessment
 
-> **Document status:** Deliverable added — assessment PDF present, Task 01 In Progress.
+> **Document status:** Submitted 07-Dec-2026 — evaluation pending.
 > **Owner:** r06u3-004
 > **Related task:** Task 01 — Security Fundamentals Assessment
 > **Last updated:** 2026-12-07
