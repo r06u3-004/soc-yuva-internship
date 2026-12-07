@@ -1,20 +1,22 @@
 # Report — Task 01
 
-> **Document status:** Slot prepared — no report submitted.
+> **Document status:** Deliverable added — assessment PDF registered; not submitted to Yuva.
 > **Owner:** r06u3-004
 > **Related task:** Task 01 — Security Fundamentals Assessment
-> **Last updated:** 2026-12-02
+> **Last updated:** 2026-12-07
 
 ## 1. Submission
 
 | Field | Value |
 |---|---|
 | Official task | Security Fundamentals Assessment |
-| Report file | `<add .docx>` |
-| Version | `<record>` |
-| Submitted on | `<record>` |
-| Submission reference | `<record>` |
-| Status | Not submitted |
+| Report file | [`TASK-01-security-fundamentals-assessment.pdf`](../../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.pdf) |
+| Format | PDF (Word export), 30 pages |
+| Version | 1.0 |
+| Added to repository | 2026-12-07 |
+| Submitted to Yuva | No |
+| Submission reference | — |
+| Status | Deliverable added — submission pending |
 
 ## 2. Expected content
 
@@ -64,4 +66,8 @@ aligned with the task objectives, not a claim of the official format.
 
 ## 6. Current state
 
-No report has been added. The slot is ready.
+The assessment PDF version 1.0 is registered in
+[`../../01-security-fundamentals/deliverables/`](../../01-security-fundamentals/deliverables/README.md)
+with its SHA-256 checksum. It has not been submitted to Yuva Internship and no grade or
+feedback is recorded. If the official submission requires `.docx`, the Word source must
+be added here as a new version.

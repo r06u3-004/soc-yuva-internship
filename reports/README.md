@@ -1,9 +1,9 @@
 # Reports — Yuva Submissions
 
-> **Document status:** Slots prepared — no report submitted.
+> **Document status:** Task 01 deliverable added; remaining slots empty.
 > **Owner:** r06u3-004
 > **Related task:** All tasks
-> **Last updated:** 2026-12-02
+> **Last updated:** 2026-12-07
 
 ## 1. Purpose
 
@@ -28,7 +28,7 @@ reports/
 
 | Task | Report | Word file | Status | Submitted on | Notes |
 |---|---|---|---|---|---|
-| 01 | Security Fundamentals Assessment | — | Not submitted | — | — |
+| 01 | Security Fundamentals Assessment | [`TASK-01-security-fundamentals-assessment.pdf`](../01-security-fundamentals/deliverables/TASK-01-security-fundamentals-assessment.pdf) | Deliverable added | — | PDF v1.0; not submitted to Yuva |
 | 02 | Hands-On Lab Implementation | — | Not submitted | — | — |
 | 03 | Real-World Case Study Analysis | — | Not submitted | — | — |
 | 04 | Security Tool Mastery Project | — | Not submitted | — | — |
@@ -46,7 +46,9 @@ TASK-05-Security-Report-<lastname>-v<version>.docx
 TASK-06-Capstone-<lastname>-v<version>.docx
 ```
 
-Adapt to the official Yuva instructions if they specify a filename format.
+Adapt to the official Yuva instructions if they specify a filename format. A PDF export
+keeps the same stem with a `.pdf` extension and is registered in the task's
+`deliverables/` folder.
 
 ## 5. Report standards
 

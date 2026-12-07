@@ -1,9 +1,9 @@
 # Task 01 — Security Fundamentals Assessment
 
-> **Document status:** Workspace prepared — assessment not completed.
+> **Document status:** Deliverable added — assessment PDF present, Task 01 In Progress.
 > **Owner:** r06u3-004
 > **Related task:** Task 01 — Security Fundamentals Assessment
-> **Last updated:** 2026-12-02
+> **Last updated:** 2026-12-07
 
 ## Objective
 
@@ -32,6 +32,8 @@ and Task 04.
 | Incident response lifecycle | [`incident-response-lifecycle.md`](incident-response-lifecycle.md) | Draft reference prepared |
 | Challenges and best practices | [`soc-challenges.md`](soc-challenges.md), [`best-practices.md`](best-practices.md) | Draft reference prepared |
 | Source list | [`references.md`](references.md) | Prepared |
+| Assessment PDF, version 1.0 | [`deliverables/TASK-01-security-fundamentals-assessment.pdf`](deliverables/TASK-01-security-fundamentals-assessment.pdf) | Added 2026-12-07 |
+| Deliverable register | [`deliverables/README.md`](deliverables/README.md) | Maintained |
 | Word assessment report | [`../reports/task-01/`](../reports/task-01/README.md) | Not submitted |
 | Evidence | [`../evidence/task-01/`](../evidence/task-01/README.md) | Not supplied |
 
@@ -50,15 +52,15 @@ and Task 04.
 
 The task can be marked **Completed** only when:
 
-- All six objectives are addressed in the Word assessment.
+- All six objectives are addressed in the assessment document.
 - Claims are supported by the sources listed in `references.md`.
 - The report follows the official Yuva submission form.
-- The Word file is placed in `reports/task-01/`.
+- The assessment file is recorded in [`deliverables/README.md`](deliverables/README.md) and, for the Word form, placed in `reports/task-01/`.
 - Any screenshots are registered in `evidence/task-01/`.
 - The root README status is updated by the repository owner.
 
 ## Note on scope
 
-The files in this directory are structured reference notes intended to support the
-assessment. They are not a substitute for the submitted report and must not be read
-as an already graded submission.
+The Markdown files in this directory are structured reference notes intended to support
+the assessment. They are not the submitted report and must not be read as graded content.
+The assessment itself is the PDF registered in [`deliverables/`](deliverables/README.md).
