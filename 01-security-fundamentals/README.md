@@ -5,6 +5,14 @@
 > **Related task:** Task 01 — Security Fundamentals Assessment
 > **Last updated:** 2026-12-07
 
+## Submission status
+
+| Field | Value |
+|---|---|
+| Submitted At | 07-Dec-2026 |
+| Status | Pending |
+| Score | Evaluation in progress... |
+
 ## Objective
 
 Produce the theoretical assessment required by Yuva Internship, covering the six
