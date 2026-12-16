@@ -61,7 +61,7 @@ task has its own workspace, evidence folder and Word report slot.
 
 | # | Official task | Workspace | Primary deliverable | Status |
 |---|---|---|---|---|
-| 01 | Security Fundamentals Assessment | [`01-security-fundamentals/`](01-security-fundamentals/README.md) | Theoretical assessment report | In Progress |
+| 01 | Security Fundamentals Assessment | [`01-security-fundamentals/`](01-security-fundamentals/README.md) | Theoretical assessment report | Submitted |
 | 02 | Hands-On Lab Implementation | [`02-hands-on-lab/`](02-hands-on-lab/README.md) | Documented controlled SOC lab and test results | Not Started |
 | 03 | Real-World Case Study Analysis | [`03-case-study/`](03-case-study/README.md) | Analysis of a sourced real-world incident | Not Started |
 | 04 | Security Tool Mastery Project | [`04-tool-mastery/`](04-tool-mastery/README.md) | Tool documentation, queries and detection rules | Not Started |
@@ -208,9 +208,9 @@ the repository owner adds it.
 | Test scenarios | Prepared as procedures; execution status is tracked in the test register |
 | Evidence | Not supplied yet |
 | KPI measurements | No measurements recorded |
-| Task 01 deliverables | Pending |
-| Word reports | No reports submitted |
-| Task completion | Task 01: In Progress. Tasks 02–06: Not Started |
+| Task 01 deliverables | Submitted |
+| Word reports | One report submitted; evaluation pending |
+| Task completion | Task 01: Submitted. Tasks 02–06: Not Started |
 
 This distinction is deliberate. A prepared template is not a completed deliverable.
 

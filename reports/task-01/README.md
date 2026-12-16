@@ -16,7 +16,7 @@
 | Version | 1.0 |
 | Added to repository | 2026-12-07 |
 | Submitted on | 2026-12-07 |
-| Status | Pending |
+| Status | Submitted |
 | Score | Evaluation in progress... |
 
 ## 2. Expected content

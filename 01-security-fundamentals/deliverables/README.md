@@ -3,5 +3,5 @@
 | Field | Value |
 |---|---|
 | Submitted At | 07-Dec-2026 |
-| Status | Pending |
+| Status | Submitted |
 | Score | Evaluation in progress... |

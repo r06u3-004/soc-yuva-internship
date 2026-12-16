@@ -10,7 +10,7 @@
 | Field | Value |
 |---|---|
 | Submitted At | 07-Dec-2026 |
-| Status | Pending |
+| Status | Submitted |
 | Score | Evaluation in progress... |
 
 ## Objective
@@ -40,9 +40,9 @@ and Task 04.
 | Incident response lifecycle | [`incident-response-lifecycle.md`](incident-response-lifecycle.md) | Draft reference prepared |
 | Challenges and best practices | [`soc-challenges.md`](soc-challenges.md), [`best-practices.md`](best-practices.md) | Draft reference prepared |
 | Source list | [`references.md`](references.md) | Prepared |
-| Assessment deliverables (PDF and DOCX) | [`deliverables/`](deliverables/README.md) | Pending |
+| Assessment deliverables (PDF and DOCX) | [`deliverables/`](deliverables/README.md) | Submitted |
 | Deliverable register | [`deliverables/README.md`](deliverables/README.md) | Maintained |
-| Word assessment report | [`../reports/task-01/`](../reports/task-01/README.md) | Not submitted |
+| Word assessment report | [`../reports/task-01/`](../reports/task-01/README.md) | Submitted |
 | Evidence | [`../evidence/task-01/`](../evidence/task-01/README.md) | Not supplied |
 
 ## Assessment coverage map
